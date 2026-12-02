@@ -1,11 +1,11 @@
 // SecurityPlus AI Lab - shared JavaScript
-// Features: 1) mobile menu  2) back-to-top button  3) copy email button  4) footer year
+// Features: 1) mobile menu  2) back-to-top button  3) copy email buttons  4) footer year
 
 // ---------- 1. Mobile menu ----------
 // Without JavaScript the menu stays visible, so the site still works.
 const menuButton = document.querySelector(".menu-button");
 const nav = document.querySelector("#site-nav");
-const phoneScreen = window.matchMedia("(max-width: 760px)");
+const phoneScreen = window.matchMedia("(max-width: 960px)"); // same width as the CSS menu breakpoint
 
 function setupMenu() {
   if (phoneScreen.matches) {
@@ -45,26 +45,29 @@ window.addEventListener("scroll", function () {
 
 toTop.addEventListener("click", function () {
   window.scrollTo({ top: 0 });
-  document.querySelector("#main").focus();
+  // Move keyboard focus back to the top without stopping the scroll
+  document.querySelector("#main").focus({ preventScroll: true });
 });
 
-// ---------- 3. Copy email button (Contact page only) ----------
-const copyButton = document.querySelector("#copy-email");
+// ---------- 3. Copy email buttons (Contact page only) ----------
+// Each button stores its address in data-email. The message appears
+// in the .copy-status paragraph inside the same card.
+const copyButtons = document.querySelectorAll(".copy-email");
 
-if (copyButton) {
-  const status = document.querySelector("#copy-status");
-  copyButton.addEventListener("click", function () {
-    const email = copyButton.dataset.email;
+copyButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    const email = button.dataset.email;
+    const status = button.closest(".card").querySelector(".copy-status");
     if (navigator.clipboard) {
       navigator.clipboard.writeText(email).then(
-        function () { status.textContent = "Email address copied: " + email; },
+        function () { status.textContent = "Copied: " + email; },
         function () { status.textContent = "Copy failed. Please copy " + email + " manually."; }
       );
     } else {
       status.textContent = "Copy is not supported here. Please copy " + email + " manually.";
     }
   });
-}
+});
 
 // ---------- 4. Current year in the footer ----------
 const year = document.querySelector("#year");

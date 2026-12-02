@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Website developer profile and educational background.">
-  <title>Team | SecurityPlus AI Lab</title>
+  <meta name="description" content="SecurityPlus AI Lab members and the student developer of this website.">
+  <title>Lab Members | SecurityPlus AI Lab</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Skip link lets keyboard users jump past the menu -->
   <a class="skip-link" href="#main">Skip to main content</a>
 
+  <!-- Site header and main navigation (same on every page) -->
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
@@ -24,7 +26,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="research.html">Research</a></li>
-        <li><a href="team.html" aria-current="page">Team</a></li>
+        <li><a href="team.html" aria-current="page">Lab Members</a></li>
         <li><a href="collaboration.html">Get Involved</a></li>
         <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -35,21 +37,52 @@
   <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Team</p>
-        <h1>Meet the developer.</h1>
-        <p class="intro">This website was designed and built by a University at Albany cybersecurity student.</p>
+        <p class="eyebrow">Lab members</p>
+        <h1>The people behind the lab.</h1>
+        <p class="intro">Meet the members of SecurityPlus AI Lab and the student who designed this website.</p>
       </div>
     </section>
 
+    <!-- Laboratory members -->
     <section class="section">
       <div class="wrap">
-        <p class="kicker">Developer profile</p>
-        <h2>Adnan Rafi</h2>
+        <p class="kicker">Our team</p>
+        <h2>Lab members</h2>
+        <div class="grid-3">
+          <article class="card member">
+            <div class="avatar small" aria-hidden="true">CJ</div>
+            <h3>Crystal Jones-Howe</h3>
+            <p class="role">Lab Director</p>
+            <p>Adjunct Instructor<br>Department of Cybersecurity<br>University at Albany</p>
+          </article>
+          <article class="card member">
+            <div class="avatar small" aria-hidden="true">MC</div>
+            <h3>Maya Chen</h3>
+            <p class="role">Ph.D. Student</p>
+            <p>Informatics<br>University at Albany</p>
+          </article>
+          <article class="card member">
+            <div class="avatar small" aria-hidden="true">JR</div>
+            <h3>Jordan Rivera</h3>
+            <p class="role">Undergraduate Student</p>
+            <p>Cybersecurity<br>University at Albany</p>
+          </article>
+        </div>
+        <p class="note">Profile photos are shown as initials.</p>
+      </div>
+    </section>
+
+    <!-- Website developer (separate from the lab team) -->
+    <section class="section tinted">
+      <div class="wrap">
+        <p class="kicker">Website developer</p>
+        <h2>About the student developer</h2>
+        <p class="lead">Adnan Rafi designed and built this website as a CYBR 201 project. He is not a member of the lab&rsquo;s research team, and the achievements below are his own academic achievements, not the lab&rsquo;s.</p>
         <div class="profile">
           <div class="profile-side">
             <div class="avatar" aria-hidden="true">AR</div>
             <h3>Adnan Rafi</h3>
-            <p>Website Developer<br>University at Albany</p>
+            <p>Student Developer<br>University at Albany</p>
             <a href="mailto:arafi2@albany.edu">arafi2@albany.edu</a>
             <a href="https://github.com/AdnanKPK">GitHub: AdnanKPK <span aria-hidden="true">&#8599;</span></a>
           </div>
@@ -58,14 +91,14 @@
             <p>His interests include digital forensics, information security, network security and emerging technologies.</p>
             <div class="mini-stats">
               <div><strong>3.79 / 4.00</strong><span>SUNY Broome graduation GPA</span></div>
-              <div><strong>Honors</strong><span>Associate degree graduate</span></div>
+              <div><strong>Honors</strong><span>Graduated with honors</span></div>
             </div>
             <h3>Education</h3>
             <dl>
               <dt>University at Albany</dt>
-              <dd>Bachelor&rsquo;s program in Cybersecurity &middot; Expected graduation 2028</dd>
+              <dd>Major: Cybersecurity &middot; Expected graduation 2028</dd>
               <dt>SUNY Broome Community College</dt>
-              <dd>Associate in Science (A.S.), Computer Security and Forensics &middot; Graduated with honors</dd>
+              <dd>A.S. in Computer Security and Forensics &middot; Graduated with honors</dd>
             </dl>
             <h3>Technical interests and skills</h3>
             <ul class="pills">
@@ -82,8 +115,8 @@
       <div class="wrap">
         <div class="band">
           <div>
-            <h2>Questions about this website?</h2>
-            <p>Reach out to the developer by email.</p>
+            <h2>Want to get in touch?</h2>
+            <p>Find contact details for the lab and for the website developer.</p>
           </div>
           <a class="button" href="contact.html">Contact <span aria-hidden="true">&rarr;</span></a>
         </div>
@@ -91,6 +124,7 @@
     </section>
   </main>
 
+  <!-- Site footer (same on every page) -->
   <footer class="footer">
     <div class="wrap footer-grid">
       <div>
@@ -99,21 +133,22 @@
           <span>SecurityPlus AI Lab</span>
         </a>
         <p>Research in accessible technology, cybersecurity, responsible AI and technology education for people with intellectual and developmental disabilities.</p>
-        <p>Contact: <a href="mailto:arafi2@albany.edu">arafi2@albany.edu</a></p>
+        <p>Lab contact: <a href="mailto:CJones-Howe@albany.edu">CJones-Howe@albany.edu</a><br>
+        Website: <a href="mailto:arafi2@albany.edu">arafi2@albany.edu</a></p>
       </div>
       <nav aria-label="Footer navigation">
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="research.html">Research</a></li>
-          <li><a href="team.html">Team</a></li>
+          <li><a href="team.html">Lab Members</a></li>
           <li><a href="collaboration.html">Get Involved</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      &copy; <span id="year">2026</span> SecurityPlus AI Lab &middot; CYBR 201 student website project, University at Albany. This is not an official University at Albany website.
+      &copy; <span id="year">2026</span> SecurityPlus AI Lab &middot; CYBR 201 student website project, University at Albany. Website designed by Adnan Rafi. This is not an official University at Albany website.
     </div>
   </footer>
 
